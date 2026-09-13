@@ -1,0 +1,4 @@
+a=15
+b=0
+sub=a-b
+print(sub)
